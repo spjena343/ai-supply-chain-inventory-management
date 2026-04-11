@@ -1,0 +1,15 @@
+{
+  "name": "@supply-chain/types",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit",
+    "check-types": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  },
+  "main": "./index.ts",
+  "types": "./index.ts"
+}
