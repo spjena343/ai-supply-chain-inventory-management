@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Future UI mockup for AI-powered supply chain inventory management system</title>
+  <desc id="desc">A polished dashboard mockup showing inventory KPIs, order reservation flow, warehouse stock, low-stock alerts, Kafka events, and AI demand forecasting.</desc>
+  <defs>
+    <linearGradient id="pageBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef7f1"/>
+      <stop offset="0.42" stop-color="#f6f8fb"/>
+      <stop offset="1" stop-color="#edf3fb"/>
+    </linearGradient>
+    <linearGradient id="primary" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#18304c" flood-opacity="0.12"/>
+    </filter>
+    <style>
+      .page { fill: url(#pageBg); }
+      .shell { fill: #ffffff; stroke: #d7e2ef; stroke-width: 1; filter: url(#shadow); }
+      .panel { fill: #ffffff; stroke: #dbe5ef; stroke-width: 1; }
+      .soft { fill: #f6f9fc; }
+      .nav { fill: #0f172a; }
+      .muted { fill: #64748b; font: 500 14px Inter, Arial, sans-serif; }
+      .tiny { fill: #64748b; font: 500 12px Inter, Arial, sans-serif; }
+      .label { fill: #334155; font: 700 13px Inter, Arial, sans-serif; }
+      .title { fill: #0f172a; font: 800 26px Inter, Arial, sans-serif; letter-spacing: 0; }
+      .h2 { fill: #0f172a; font: 800 18px Inter, Arial, sans-serif; }
+      .h3 { fill: #0f172a; font: 800 15px Inter, Arial, sans-serif; }
+      .metric { fill: #0f172a; font: 800 30px Inter, Arial, sans-serif; letter-spacing: 0; }
+      .white { fill: #ffffff; }
+      .good { fill: #059669; }
+      .bad { fill: #dc2626; }
+      .warn { fill: #d97706; }
+      .blue { fill: #2563eb; }
+      .line { stroke: #dbe5ef; stroke-width: 1; }
+      .barGood { fill: #14b8a6; }
+      .barBlue { fill: #3b82f6; }
+      .barWarn { fill: #f59e0b; }
+      .barBad { fill: #ef4444; }
+      .chipText { font: 800 12px Inter, Arial, sans-serif; }
+      .buttonText { font: 800 13px Inter, Arial, sans-serif; }
+      .mono { fill: #475569; font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect class="page" x="0" y="0" width="1440" height="1000"/>
+  <rect class="shell" x="40" y="32" width="1360" height="936" rx="24"/>
+
+  <rect class="nav" x="40" y="32" width="236" height="936" rx="24"/>
+  <rect class="nav" x="236" y="32" width="40" height="936"/>
+  <circle cx="88" cy="88" r="22" fill="url(#primary)"/>
+  <path d="M78 91h20M81 84h14M84 98h8" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <text x="124" y="84" class="white" style="font: 800 17px Inter, Arial, sans-serif;">SupplyOS</text>
+  <text x="124" y="105" fill="#94a3b8" style="font: 600 12px Inter, Arial, sans-serif;">AI Inventory Control</text>
+
+  <g transform="translate(64 155)">
+    <rect x="0" y="0" width="188" height="42" rx="8" fill="#1e293b"/>
+    <path d="M18 15h15v13H18zM21 12h9" stroke="#5eead4" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <text x="48" y="26" fill="#ffffff" style="font: 800 14px Inter, Arial, sans-serif;">Dashboard</text>
+
+    <path d="M18 73h16M18 82h16M18 91h16" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+    <text x="48" y="86" fill="#cbd5e1" style="font: 700 14px Inter, Arial, sans-serif;">Inventory</text>
+
+    <path d="M18 135h15l5 9h-20zM22 132h7" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linejoin="round"/>
+    <text x="48" y="145" fill="#cbd5e1" style="font: 700 14px Inter, Arial, sans-serif;">Orders</text>
+
+    <path d="M18 198h19M18 207h12M18 216h16" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+    <text x="48" y="209" fill="#cbd5e1" style="font: 700 14px Inter, Arial, sans-serif;">Warehouses</text>
+
+    <path d="M25 262v-22M17 250l8-10 8 10" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="267" fill="#cbd5e1" style="font: 700 14px Inter, Arial, sans-serif;">Forecasts</text>
+
+    <path d="M18 323h20M22 313h12M22 333h12" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+    <text x="48" y="328" fill="#cbd5e1" style="font: 700 14px Inter, Arial, sans-serif;">Kafka Stream</text>
+  </g>
+
+  <rect x="64" y="844" width="188" height="82" rx="12" fill="#172033" stroke="#334155"/>
+  <text x="84" y="874" fill="#e2e8f0" style="font: 800 13px Inter, Arial, sans-serif;">System Health</text>
+  <circle cx="88" cy="901" r="6" fill="#22c55e"/>
+  <text x="102" y="906" fill="#cbd5e1" style="font: 700 12px Inter, Arial, sans-serif;">Kafka, DB, Redis online</text>
+
+  <g transform="translate(316 70)">
+    <text x="0" y="28" class="title">Inventory Command Center</text>
+    <text x="0" y="53" class="muted">Reservations, replenishment, anomaly alerts, and live order flow</text>
+    <rect x="790" y="0" width="154" height="40" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="814" y="25" class="buttonText blue">Create Transfer</text>
+    <rect x="960" y="0" width="144" height="40" rx="8" fill="url(#primary)"/>
+    <text x="987" y="25" class="buttonText white">New Order</text>
+  </g>
+
+  <g transform="translate(316 150)">
+    <rect class="panel" x="0" y="0" width="244" height="132" rx="14"/>
+    <text x="20" y="34" class="label">Available Stock</text>
+    <text x="20" y="78" class="metric">128.4k</text>
+    <text x="20" y="108" class="good" style="font: 800 13px Inter, Arial, sans-serif;">+8.2% this week</text>
+    <circle cx="204" cy="40" r="22" fill="#ccfbf1"/>
+    <path d="M193 44l8 8 15-22" stroke="#0d9488" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect class="panel" x="268" y="0" width="244" height="132" rx="14"/>
+    <text x="288" y="34" class="label">Reserved Orders</text>
+    <text x="288" y="78" class="metric">1,482</text>
+    <text x="288" y="108" class="blue" style="font: 800 13px Inter, Arial, sans-serif;">Kafka synced live</text>
+    <circle cx="472" cy="40" r="22" fill="#dbeafe"/>
+    <path d="M461 40h22M472 29v22" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+
+    <rect class="panel" x="536" y="0" width="244" height="132" rx="14"/>
+    <text x="556" y="34" class="label">Low Stock Alerts</text>
+    <text x="556" y="78" class="metric">24</text>
+    <text x="556" y="108" class="warn" style="font: 800 13px Inter, Arial, sans-serif;">6 critical products</text>
+    <circle cx="740" cy="40" r="22" fill="#fef3c7"/>
+    <path d="M740 27l15 27h-30z" stroke="#d97706" stroke-width="3" fill="none" stroke-linejoin="round"/>
+
+    <rect class="panel" x="804" y="0" width="244" height="132" rx="14"/>
+    <text x="824" y="34" class="label">Forecast Accuracy</text>
+    <text x="824" y="78" class="metric">94.7%</text>
+    <text x="824" y="108" class="good" style="font: 800 13px Inter, Arial, sans-serif;">AI model healthy</text>
+    <circle cx="1008" cy="40" r="22" fill="#dcfce7"/>
+    <path d="M998 48c8-24 20-24 28-4" stroke="#16a34a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(316 314)">
+    <rect class="panel" x="0" y="0" width="684" height="338" rx="14"/>
+    <text x="22" y="34" class="h2">Inventory Reservation Pipeline</text>
+    <text x="22" y="58" class="muted">ORDER_CREATED event reserves stock across warehouses without reducing physical quantity</text>
+
+    <rect x="28" y="91" width="132" height="64" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="48" y="118" class="h3">Order API</text>
+    <text x="48" y="139" class="tiny">POST /orders</text>
+    <path d="M168 123h74" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M232 114l14 9-14 9" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linejoin="round"/>
+
+    <rect x="254" y="91" width="132" height="64" rx="10" fill="#ecfeff" stroke="#99f6e4"/>
+    <text x="285" y="118" class="h3">Kafka</text>
+    <text x="276" y="139" class="tiny">orders topic</text>
+    <path d="M394 123h74" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M458 114l14 9-14 9" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linejoin="round"/>
+
+    <rect x="480" y="91" width="160" height="64" rx="10" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <text x="502" y="118" class="h3">Reserve Stock</text>
+    <text x="502" y="139" class="tiny">transaction safe</text>
+
+    <line x1="72" y1="200" x2="620" y2="200" class="line"/>
+    <circle cx="72" cy="200" r="8" fill="#2563eb"/>
+    <circle cx="230" cy="200" r="8" fill="#0d9488"/>
+    <circle cx="394" cy="200" r="8" fill="#f59e0b"/>
+    <circle cx="560" cy="200" r="8" fill="#16a34a"/>
+    <text x="44" y="232" class="tiny">Create order</text>
+    <text x="187" y="232" class="tiny">Check audit log</text>
+    <text x="350" y="232" class="tiny">Split reservation</text>
+    <text x="518" y="232" class="tiny">Emit alerts</text>
+
+    <rect x="28" y="270" width="598" height="42" rx="8" fill="#f8fafc"/>
+    <text x="48" y="296" class="mono">reservedQty += quantityToReserve | inventoryEvent: reserved | anomalyAlert: low_stock</text>
+
+    <rect class="panel" x="716" y="0" width="332" height="338" rx="14"/>
+    <text x="738" y="34" class="h2">AI Demand Forecast</text>
+    <text x="738" y="58" class="muted">Next 30 days by product category</text>
+    <line x1="754" y1="268" x2="1014" y2="268" stroke="#cbd5e1" stroke-width="1"/>
+    <line x1="754" y1="94" x2="754" y2="268" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M754 238 C802 212, 816 170, 856 188 S918 230, 954 162 S992 116, 1014 126" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+    <path d="M754 246 C800 238, 824 218, 856 226 S920 248, 954 214 S990 176, 1014 190" fill="none" stroke="#14b8a6" stroke-width="4" stroke-linecap="round"/>
+    <rect x="760" y="296" width="10" height="10" rx="2" fill="#2563eb"/>
+    <text x="778" y="305" class="tiny">Electronics</text>
+    <rect x="870" y="296" width="10" height="10" rx="2" fill="#14b8a6"/>
+    <text x="888" y="305" class="tiny">Packaging</text>
+  </g>
+
+  <g transform="translate(316 684)">
+    <rect class="panel" x="0" y="0" width="512" height="234" rx="14"/>
+    <text x="22" y="34" class="h2">Warehouse Stock</text>
+    <text x="22" y="58" class="muted">Available vs reserved by location</text>
+    <text x="22" y="96" class="label">Mumbai WH</text>
+    <rect x="124" y="82" width="340" height="16" rx="8" fill="#e2e8f0"/>
+    <rect x="124" y="82" width="252" height="16" rx="8" class="barGood"/>
+    <rect x="376" y="82" width="54" height="16" rx="8" class="barBlue"/>
+    <text x="22" y="136" class="label">Delhi WH</text>
+    <rect x="124" y="122" width="340" height="16" rx="8" fill="#e2e8f0"/>
+    <rect x="124" y="122" width="184" height="16" rx="8" class="barGood"/>
+    <rect x="308" y="122" width="82" height="16" rx="8" class="barBlue"/>
+    <text x="22" y="176" class="label">Bangalore WH</text>
+    <rect x="124" y="162" width="340" height="16" rx="8" fill="#e2e8f0"/>
+    <rect x="124" y="162" width="120" height="16" rx="8" class="barWarn"/>
+    <rect x="244" y="162" width="108" height="16" rx="8" class="barBlue"/>
+    <rect x="22" y="202" width="12" height="12" rx="3" class="barGood"/>
+    <text x="42" y="212" class="tiny">Available</text>
+    <rect x="128" y="202" width="12" height="12" rx="3" class="barBlue"/>
+    <text x="148" y="212" class="tiny">Reserved</text>
+
+    <rect class="panel" x="536" y="0" width="512" height="234" rx="14"/>
+    <text x="558" y="34" class="h2">Low Stock Alerts</text>
+    <text x="558" y="58" class="muted">Prioritized by severity and reorder point</text>
+    <rect x="558" y="78" width="468" height="42" rx="8" fill="#fff7ed" stroke="#fed7aa"/>
+    <text x="576" y="104" class="h3">SKU-AX204 Battery Pack</text>
+    <text x="880" y="104" class="bad" style="font: 800 12px Inter, Arial, sans-serif;">critical</text>
+    <rect x="558" y="130" width="468" height="42" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="576" y="156" class="h3">SKU-PL910 Packaging Roll</text>
+    <text x="888" y="156" class="warn" style="font: 800 12px Inter, Arial, sans-serif;">medium</text>
+    <rect x="558" y="182" width="468" height="42" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="576" y="208" class="h3">SKU-MT332 Motor Assembly</text>
+    <text x="892" y="208" class="blue" style="font: 800 12px Inter, Arial, sans-serif;">watch</text>
+  </g>
+
+  <g transform="translate(1056 314)">
+    <rect class="panel" x="0" y="0" width="292" height="604" rx="14"/>
+    <text x="22" y="34" class="h2">Live Events</text>
+    <text x="22" y="58" class="muted">Kafka consumer activity</text>
+
+    <line x1="39" y1="88" x2="39" y2="536" stroke="#dbe5ef" stroke-width="2"/>
+    <circle cx="39" cy="100" r="7" fill="#2563eb"/>
+    <text x="60" y="103" class="h3">ORDER_CREATED</text>
+    <text x="60" y="124" class="tiny">ORD-1048 reserved 12 units</text>
+
+    <circle cx="39" cy="176" r="7" fill="#14b8a6"/>
+    <text x="60" y="179" class="h3">INVENTORY_RESERVED</text>
+    <text x="60" y="200" class="tiny">Mumbai WH + Delhi WH</text>
+
+    <circle cx="39" cy="252" r="7" fill="#f59e0b"/>
+    <text x="60" y="255" class="h3">LOW_STOCK</text>
+    <text x="60" y="276" class="tiny">SKU-AX204 below reorder point</text>
+
+    <circle cx="39" cy="328" r="7" fill="#16a34a"/>
+    <text x="60" y="331" class="h3">REPLENISHMENT</text>
+    <text x="60" y="352" class="tiny">PO suggested for 240 units</text>
+
+    <circle cx="39" cy="404" r="7" fill="#2563eb"/>
+    <text x="60" y="407" class="h3">FORECAST_REFRESH</text>
+    <text x="60" y="428" class="tiny">Model confidence 94.7%</text>
+
+    <rect x="22" y="488" width="248" height="70" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="42" y="516" class="label">Consumer Lag</text>
+    <text x="42" y="544" class="metric" style="font-size:24px;">0.8s</text>
+    <text x="172" y="539" class="good" style="font: 800 12px Inter, Arial, sans-serif;">healthy</text>
+  </g>
+</svg>
